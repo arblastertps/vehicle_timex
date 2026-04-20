@@ -1,0 +1,16 @@
+__pycache__/
+.vscode/
+.pytest_cache/
+*.py[cod]
+
+# file for storing environment variables
+*.env
+
+# folder for storing premise logs
+notebooks/export/
+
+# folder for storing non-shareable intermediate data
+data_store_closed/
+
+# folder for non-shareable (and unused) scraps of code
+scraps/

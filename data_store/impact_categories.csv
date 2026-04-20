@@ -1,0 +1,26 @@
+family,impact category,unit
+EF v3.1,acidification,mol H+-Eq
+EF v3.1,climate change,kg CO2-Eq
+EF v3.1,climate change: biogenic,kg CO2-Eq
+EF v3.1,climate change: fossil,kg CO2-Eq
+EF v3.1,climate change: land use and land use change,kg CO2-Eq
+EF v3.1,ecotoxicity: freshwater,CTUe
+EF v3.1,"ecotoxicity: freshwater, inorganics",CTUe
+EF v3.1,"ecotoxicity: freshwater, organics",CTUe
+EF v3.1,energy resources: non-renewable,"MJ, net calorific value"
+EF v3.1,eutrophication: freshwater,kg P-Eq
+EF v3.1,eutrophication: marine,kg N-Eq
+EF v3.1,eutrophication: terrestrial,mol N-Eq
+EF v3.1,human toxicity: carcinogenic,CTUh
+EF v3.1,"human toxicity: carcinogenic, inorganics",CTUh
+EF v3.1,"human toxicity: carcinogenic, organics",CTUh
+EF v3.1,human toxicity: non-carcinogenic,CTUh
+EF v3.1,"human toxicity: non-carcinogenic, inorganics",CTUh
+EF v3.1,"human toxicity: non-carcinogenic, organics",CTUh
+EF v3.1,ionising radiation: human health,kBq U235-Eq
+EF v3.1,land use,dimensionless
+EF v3.1,material resources: metals/minerals,kg Sb-Eq
+EF v3.1,ozone depletion,kg CFC-11-Eq
+EF v3.1,particulate matter formation,disease incidence
+EF v3.1,photochemical oxidant formation: human health,kg NMVOC-Eq
+EF v3.1,water use,m3 world Eq deprived

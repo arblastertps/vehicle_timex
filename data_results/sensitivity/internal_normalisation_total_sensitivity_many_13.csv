@@ -1,0 +1,17 @@
+,talc-PP,softwood-PP
+acidification,1.0,0.9679728771806388
+climate change,1.0,0.9720986658618891
+ecotoxicity: freshwater,1.0,0.9635595296201379
+energy resources: non-renewable,0.9999999999999999,0.9612260448472728
+eutrophication: freshwater,0.9999999999999999,0.9434802057882902
+eutrophication: marine,1.0,0.9679373583182911
+eutrophication: terrestrial,1.0,0.9687932250023568
+human toxicity: carcinogenic,1.0,0.9508019412799834
+human toxicity: non-carcinogenic,1.0000000000000002,0.9139913912832169
+ionising radiation: human health,0.9999999999999997,0.8828478877468293
+land use,0.9680712614669412,1.0
+material resources: metals/minerals,1.0,0.8383692418345533
+ozone depletion,1.0,0.9610593069298177
+particulate matter formation,0.9999999999999998,0.9674628543067596
+photochemical oxidant formation: human health,1.0,0.9661988488274686
+water use,1.0000000000000002,0.9764426177697351

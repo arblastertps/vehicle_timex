@@ -1,0 +1,1 @@
+# to use the functions in this folder, add "PYTHONPATH  =  ./scripts" to the .env file
