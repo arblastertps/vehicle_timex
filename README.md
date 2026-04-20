@@ -28,3 +28,7 @@ Once you have recreated our environment and created an `.env` file, you can run 
 ## Recreating partial workflow
 
 Recreating the full workflow takes quite a while (in our case, >20 hours). From the `.pkl` files we provide, it's possible to explore the results notebooks (numbered `02.01` and `02.02`) without having to run any previous notebooks. You will still need a `.env` file and appropriate environment, as you would for the full workflow, but you can skip the creation of databases and the execution of LCA calculations.
+
+## Locating figure data
+
+In this repository, the created figures are all stored in the `data_results` folder. There, you can find each figure as `.png` and `.pdf` files, with the data that's presented included in one or more `.csv` files. Typically, a `.csv` file only records data for a single figure panel, with its file name indicating which one. So, `[figure_name]_0.csv` has the data corresponding to panel A of `[figure_name].png`, `[figure_name]_1.csv` has the data for panel B, and so on.
