@@ -182,6 +182,13 @@ def plot_two_axes(config_1, config_2, figsize=None, suptitle=None, add_shared_le
 
     return fig, [ax1, ax2]
 
+class SciFormatter(mticker.ScalarFormatter):
+    def get_offset(self):
+        s = super().get_offset()
+        if not s:  # exponent is 0, so matplotlib returns ''
+            return r"$\times\mathdefault{10^{0}}$"
+        return s
+
 class BasePlotter:
     """Base class for creating consistent matplotlib plots with legends."""
     
@@ -431,7 +438,7 @@ class BasePlotter:
 
         # Apply scientific notation to value axis
         if sci_notation:
-            formatter = mticker.ScalarFormatter(useMathText=True)
+            formatter = SciFormatter(useMathText=True)
             formatter.set_scientific(True)
             formatter.set_powerlimits((0, 0))
             axis_to_format = ax.xaxis if orientation == "horizontal" else ax.yaxis
